@@ -62,3 +62,4 @@ Adopt the habit of saving named Effect stacks per project stage from day one. I 
 Lumion is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior and availability may change between releases.
 
 <!-- m:8f27582ac5 -->
+
